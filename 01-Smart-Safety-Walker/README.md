@@ -45,6 +45,15 @@ My primary responsibilities focused on electrical and electronic subsystem devel
 
 ## 3. System Architecture
 
+<p align="center">
+  <img src="Electrical/system-architecture.png" width="750" alt="Smart Safety Walker system architecture">
+</p>
+
+<p align="center">
+  <em>Overall system architecture illustrating power distribution, sensor inputs, central processing and warning outputs.</em>
+</p>
+
+
 The system uses an Arduino Nano ESP32 as its central controller, integrating three sensing subsystems with a common warning interface.
 
 | Subsystem | Component | Function |
@@ -61,6 +70,15 @@ The system uses an Arduino Nano ESP32 as its central controller, integrating thr
 ## 4. Electrical System Design
 
 ### Power Supply
+
+<p align="center">
+  <img src="Electrical/power-distribution.png" width="850" alt="Power distribution and battery monitoring circuit">
+</p>
+
+<p align="center">
+  <em>Power distribution and battery-voltage monitoring circuit incorporating DC-DC voltage regulation and an ADC voltage divider.</em>
+</p>
+
 
 The prototype uses six 1.5 V alkaline batteries connected in series, providing a nominal 9 V supply.
 
@@ -131,6 +149,15 @@ The hardware shown represents a functional breadboard-based engineering prototyp
 
 
 ## 5. Hardware and Software Integration
+
+<p align="center">
+  <img src="Electrical/software-control-flowchart.png" width="850" alt="Embedded software control flowchart">
+</p>
+
+<p align="center">
+  <em>Embedded system control flowchart illustrating sensor initialization, time-based sampling, fault monitoring and priority-based warning selection.</em>
+</p>
+
 
 The system integrates multiple sensing and processing functions through:
 
