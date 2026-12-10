@@ -187,6 +187,57 @@ The following results were achieved collectively by the project team.
 
 Operating time was evaluated under stationary test conditions.
 
+### Inclination Measurement Accuracy
+
+<p align="center">
+  <img src="Testing/inclination-accuracy.png" width="650" alt="IMU inclination measurement accuracy">
+</p>
+
+The MPU6050 inclination sensing subsystem was evaluated across 12 trials at angles of 0, 5, 10 and 15 degrees.
+
+- Average inclination error: 0.29 degrees.
+- Maximum inclination error: 1.26 degrees.
+- Design requirement: within +/- 2 degrees.
+
+The subsystem satisfied the inclination accuracy requirement under static testing conditions.
+
+### Wheel-Speed and Distance Measurement
+
+<p align="center">
+  <img src="Testing/wheel-distance-accuracy.png" width="650" alt="Hall-effect wheel distance measurement results">
+</p>
+
+The Hall-effect sensing subsystem was evaluated using repeated measurements along a 3-metre reference path.
+
+- Number of trials: 15.
+- Average measured distance: 3.054 m.
+- Mean absolute percentage error: 4.41%.
+
+### Time-of-Flight Sensor Reliability
+
+<p align="center">
+  <img src="Testing/tof-valid-reading-rates.png" width="600" alt="ToF sensing zone measurement reliability">
+</p>
+
+The VL53L5CX sensor was evaluated across three test runs to determine the reliability of distance measurements from its multizone sensing array.
+
+The nearest four sensing columns demonstrated valid-reading rates above 99.5%, while the more distant columns exhibited reduced measurement reliability.
+
+Ground-drop detection achieved 17 successful detections across 19 trials, corresponding to a success rate of 89.5%.
+
+### Supporting Experimental Evidence
+
+Additional testing records are available below:
+
+- [Design requirements verification](Testing/requirements-verification.png)
+- [Ground-drop detection test records](Testing/ground-drop-test-records.png)
+- [Internal warning response measurements](Testing/warning-response-records.png)
+- [Speed warning test records](Testing/speed-warning-records.png)
+- [Wheel distance measurement records](Testing/wheel-distance-test-records.png)
+
+All experimental results represent collaborative team achievements obtained under controlled prototype testing conditions.
+
+
 ## 7. Engineering Challenges and Limitations
 
 The development process identified several engineering challenges:
