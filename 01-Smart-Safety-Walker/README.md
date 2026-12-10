@@ -170,6 +170,17 @@ The system integrates multiple sensing and processing functions through:
 
 Individual sensor-processing algorithms were developed collaboratively across the engineering team, with my main focus on electrical hardware, power distribution and warning-system integration.
 
+### Source Code and Software Documentation
+
+The original and revised Arduino firmware are available in the software directory.
+
+- [Embedded Software Documentation](Software/README.md)
+- [Original Project Firmware](Software/Original-Project-Version/Walker_ESP32_MPU_ToF_Hall_MasterPowerSwitch/Walker_ESP32_MPU_ToF_Hall_MasterPowerSwitch.ino)
+- [Revised Project Firmware](Software/Revised-Project-Version/SmartSafetyWalker_Hall_Revised/SmartSafetyWalker_Hall_Revised.ino)
+
+Detailed documentation includes library dependencies, hardware pin assignments, software architecture, speed detection algorithms and version comparisons.
+
+
 ## 6. Experimental Results
 
 The following results were achieved collectively by the project team.
