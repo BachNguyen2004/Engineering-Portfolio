@@ -252,6 +252,39 @@ Automatic braking was excluded from the final prototype following unsuccessful a
 
 The prototype demonstrated the feasibility of the proposed monitoring system but requires further development and verification before practical deployment.
 
+### 7.1 Wheel-Speed Detection and Post-Demonstration Debugging
+
+During the original project demonstration, the Hall-effect
+wheel-speed measurement did not operate as intended.
+
+The team identified a suspected issue involving stationary
+detection logic, which prevented speed measurements from
+updating correctly during short periods of movement.
+
+Following the demonstration, the team revised the software
+to continuously monitor wheel rotations, reject invalid
+magnetic pulses and smooth speed measurements.
+
+Subsequent experimental testing demonstrated:
+
+- Functional wheel-speed measurement.
+- A mean absolute distance measurement error of 4.41%.
+- Successful excessive-speed warning activation across
+  three trials using a reduced threshold of 0.5 m/s.
+
+A further software revision was prepared in December 2026
+for portfolio development, introducing interval-based speed
+estimation, speed smoothing, adaptive stop detection and
+improved serial diagnostics.
+
+This portfolio revision has undergone simulated testing of
+the speed-processing logic but has not been verified on
+the original physical prototype.
+
+The original experimental results remain associated with
+the university team's tested software version.
+
+
 ## 8. Future Improvements
 
 - Detailed electrical schematic documentation using KiCad.
