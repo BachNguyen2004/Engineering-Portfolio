@@ -1,1 +1,175 @@
+# Smart Safety Walker
+
+**Embedded Systems | Assistive Technology | Electronic Engineering**
+
+University of Melbourne — ELEN30013 Electronic System Implementation  
+Semester 2, 2026 | Three-member engineering team
+
+## 1. Project Overview
+
+The Smart Safety Walker is an attachable electronic monitoring and warning system designed to improve the safety of conventional wheeled walkers for elderly users and individuals with reduced mobility.
+
+The prototype integrates multiple sensors to identify potentially hazardous conditions and provides visual and audible warnings without modifying the existing mechanical braking system.
+
+### Core Functions
+
+- Ground-drop and edge detection.
+- Uphill and downhill inclination monitoring.
+- Wheel-speed measurement and excessive-speed warnings.
+- Visual and audible hazard notifications.
+- Sensor fault monitoring.
+- Portable battery-powered operation.
+
+## 2. My Responsibilities
+
+My primary responsibilities focused on electrical and electronic subsystem development, hardware implementation and system integration.
+
+- Contributed to overall electronic system design.
+- Designed and implemented the portable power supply and power distribution circuitry.
+- Developed a resistive voltage-divider circuit for battery-voltage monitoring.
+- Integrated the LCD and buzzer warning interfaces.
+- Performed electrical wiring and hardware assembly.
+- Assisted with sensor integration and system troubleshooting.
+- Produced system architecture diagrams, circuit diagrams and control flowcharts.
+- Contributed extensively to technical documentation.
+
+## 3. System Architecture
+
+The system uses an Arduino Nano ESP32 as its central controller, integrating three sensing subsystems with a common warning interface.
+
+| Subsystem | Component | Function |
+|---|---|---|
+| Microcontroller | Arduino Nano ESP32 | Central processing and system control |
+| Ground detection | VL53L5CX ToF sensor | Multizone ground-drop detection |
+| Inclination monitoring | MPU6050 IMU | Slope-angle measurement |
+| Speed monitoring | Hall-effect sensor | Wheel rotation and speed measurement |
+| Power regulation | DC-DC buck converter | Regulated 5 V supply |
+| Battery monitoring | Resistive voltage divider | Battery-voltage measurement circuit |
+| Visual interface | 16x2 LCD | Hazard and system status messages |
+| Audible interface | Buzzer | Hazard-specific warning signals |
+
+## 4. Electrical System Design
+
+### Power Supply
+
+The prototype uses six 1.5 V alkaline batteries connected in series, providing a nominal 9 V supply.
+
+A DC-DC buck converter regulates the battery voltage to approximately 5 V, supplying the Arduino Nano ESP32 and associated electronic components.
+
+The system incorporates:
+
+- Master power switch.
+- Regulated 5 V and 3.3 V power distribution.
+- Common electrical ground.
+- Battery-voltage monitoring circuitry.
+
+### Battery Voltage Monitoring
+
+A resistive voltage divider was designed using:
+
+- R1 = 30 kOhm
+- R2 = 10 kOhm
+- Nominal battery voltage = 9 V
+- Nominal ADC input voltage = 2.25 V
+
+This circuit reduces the battery voltage to one-quarter of its original value for measurement through the ESP32 analogue input.
+
+The battery-monitoring circuit was developed, although the complete low-battery warning functionality was not verified in the final prototype.
+
+### Warning Interface
+
+The LCD and buzzer provide different warnings depending on the detected hazard.
+
+| Condition | LCD Message | Buzzer |
+|---|---|---|
+| Normal operation | SYSTEM NORMAL | Off |
+| Confirmed ground drop | EDGE DETECTED! | 1800 Hz |
+| Excessive speed | EXCESSIVE SPEED! | 1600 Hz |
+| Excessive inclination | SLOPE WARNING | 1000 Hz |
+| Possible ground drop | POSSIBLE EDGE! | Off |
+| Sensor fault | SENSOR FAULT | 1500 Hz |
+
+The LCD uses a 4-bit parallel interface to reduce GPIO requirements.
+
+## 5. Hardware and Software Integration
+
+The system integrates multiple sensing and processing functions through:
+
+- I2C communication.
+- Analogue-to-digital conversion.
+- Digital GPIO interfaces.
+- Interrupt-based wheel-speed measurement.
+- Time-based sensor sampling.
+- Priority-based warning selection.
+
+Individual sensor-processing algorithms were developed collaboratively across the engineering team, with my main focus on electrical hardware, power distribution and warning-system integration.
+
+## 6. Experimental Results
+
+The following results were achieved collectively by the project team.
+
+| Performance Metric | Design Target | Experimental Result |
+|---|---|---|
+| Minimum detectable ground drop | 10 cm | 10 cm |
+| Ground-drop detection success | 90% | 89.5% (17/19 trials) |
+| Ground-drop detection range | 1 m | Approximately 0.65 m |
+| Inclination measurement error | Within +/- 2 degrees | 0.29 degrees average |
+| Maximum inclination error | Within +/- 2 degrees | 1.26 degrees |
+| Operating time | At least 2 hours | 2 hours 5 minutes |
+| Speed warning | 1 m/s | Verified at reduced 0.5 m/s threshold |
+| Warning response time | 200 ms | 198.5 ms average internal delay; full response not verified |
+
+Operating time was evaluated under stationary test conditions.
+
+## 7. Engineering Challenges and Limitations
+
+The development process identified several engineering challenges:
+
+- Integrating sensors with different sampling frequencies.
+- Maintaining reliable electrical connections during movement.
+- Reduced ToF measurement reliability at longer distances.
+- Balancing detection reliability with warning response time.
+- Mechanical limitations of the proposed automatic braking system.
+
+Automatic braking was excluded from the final prototype following unsuccessful actuator implementation.
+
+The prototype demonstrated the feasibility of the proposed monitoring system but requires further development and verification before practical deployment.
+
+## 8. Future Improvements
+
+- Detailed electrical schematic documentation using KiCad.
+- Improved wiring organisation and secure electrical connectors.
+- Complete battery-monitoring and low-battery warning verification.
+- Improved ground-drop detection range and reliability.
+- Further dynamic testing under realistic operating conditions.
+- Potential PCB development for improved hardware integration.
+
+## 9. Technical Skills Demonstrated
+
+- Embedded electronic systems.
+- Electrical circuit design.
+- DC-DC voltage regulation.
+- Battery-voltage monitoring.
+- Arduino Nano ESP32.
+- Sensor and hardware integration.
+- Electrical wiring and troubleshooting.
+- Human-machine interfaces.
+- System architecture and technical documentation.
+- Engineering verification and testing.
+
+## 10. Team and Academic Context
+
+This project was developed as part of ELEN30013 Electronic System Implementation at the University of Melbourne.
+
+Team members:
+
+- The Bach Nguyen
+- Yui Hei Luk
+- Jakab Nyeste
+
+The prototype and experimental results represent collaborative team achievements. Individual responsibilities are distinguished throughout this portfolio.
+
+---
+
+[Return to Engineering Portfolio](../README.md)
 
