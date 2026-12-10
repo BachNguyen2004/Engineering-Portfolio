@@ -5,6 +5,16 @@
 University of Melbourne — ELEN30013 Electronic System Implementation  
 Semester 2, 2026 | Three-member engineering team
 
+<p align="center">
+  <img src="Images/complete-prototype.jpg" width="320" alt="Smart Safety Walker front view">
+  <img src="Images/prototype-side-view.jpg" width="320" alt="Smart Safety Walker side view">
+</p>
+
+<p align="center">
+  <em>Smart Safety Walker prototype – front and side views showing the physical integration of electronic subsystems onto a conventional wheeled walker.</em>
+</p>
+
+
 ## 1. Project Overview
 
 The Smart Safety Walker is an attachable electronic monitoring and warning system designed to improve the safety of conventional wheeled walkers for elderly users and individuals with reduced mobility.
@@ -90,6 +100,35 @@ The LCD and buzzer provide different warnings depending on the detected hazard.
 | Sensor fault | SENSOR FAULT | 1500 Hz |
 
 The LCD uses a 4-bit parallel interface to reduce GPIO requirements.
+
+### Physical Hardware Implementation
+
+#### Under-seat Electronics
+
+<p align="center">
+  <img src="Images/underseat_electronics.jpg" width="600" alt="Under-seat electronics">
+</p>
+
+The main electronic assembly was installed underneath the walker's seat, housing the portable battery supply, power distribution circuitry, microcontroller and sensor connections.
+
+#### Visual and Audible Warning Interface
+
+<p align="center">
+  <img src="Images/warning_interface.jpg" width="400" alt="LCD and buzzer warning interface">
+</p>
+
+The handlebar-mounted LCD and buzzer provide visual and audible warnings within the user's accessible viewing area.
+
+#### Time-of-Flight Sensor Mounting
+
+<p align="center">
+  <img src="Images/tof-sensor-mount.jpg" width="400" alt="Time-of-Flight sensor mounting">
+</p>
+
+The front-mounted VL53L5CX Time-of-Flight sensor is positioned to monitor the ground ahead and identify potential changes in terrain elevation.
+
+The hardware shown represents a functional breadboard-based engineering prototype. Improved cable management, secure connectors and PCB integration are potential future improvements.
+
 
 ## 5. Hardware and Software Integration
 
