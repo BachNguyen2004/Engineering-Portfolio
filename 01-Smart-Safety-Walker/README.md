@@ -32,16 +32,19 @@ The prototype integrates multiple sensors to identify potentially hazardous cond
 
 ## 2. My Responsibilities
 
-My primary responsibilities focused on electrical and electronic subsystem development, hardware implementation and system integration.
+My primary responsibilities focused on electrical subsystem design,
+hardware implementation, electrical wiring and system integration.
 
-- Contributed to overall electronic system design.
 - Designed and implemented the portable power supply and power distribution circuitry.
-- Developed a resistive voltage-divider circuit for battery-voltage monitoring.
-- Integrated the LCD and buzzer warning interfaces.
-- Performed electrical wiring and hardware assembly.
-- Assisted with sensor integration and system troubleshooting.
+- Designed the battery-voltage monitoring circuit using a resistive voltage divider.
+- Contributed to MPU6050 inclination sensing and slope-warning system integration.
+- Integrated the 16x2 LCD and buzzer warning interfaces.
+- Responsible for electrical wiring, circuit assembly and hardware connections across the prototype.
+- Contributed to system integration and electrical troubleshooting.
 - Produced system architecture diagrams, circuit diagrams and control flowcharts.
 - Contributed extensively to technical documentation.
+- Identified opportunities to improve wiring reliability, cable management and hardware packaging for future product development.
+
 
 ## 3. System Architecture
 
@@ -295,15 +298,45 @@ the original physical prototype.
 The original experimental results remain associated with
 the university team's tested software version.
 
-
 ## 8. Future Improvements
 
-- Detailed electrical schematic documentation using KiCad.
-- Improved wiring organisation and secure electrical connectors.
-- Complete battery-monitoring and low-battery warning verification.
-- Improved ground-drop detection range and reliability.
-- Further dynamic testing under realistic operating conditions.
-- Potential PCB development for improved hardware integration.
+### 8.1 Electrical and Electronic System Development
+
+- Complete detailed electrical schematic documentation using KiCad.
+- Develop a custom PCB to replace breadboard circuitry.
+- Implement and verify battery-voltage monitoring and low-battery warnings.
+- Verify sensor interfaces and electrical signal integrity.
+
+### 8.2 Product Integration and Wiring Optimisation
+
+The original prototype utilised breadboards and jumper
+wires to facilitate rapid development, testing and
+electrical troubleshooting.
+
+A future product-oriented design would incorporate:
+
+- Secure electrical connectors and organised wiring harnesses.
+- Concealed or protected cable routing along the walker frame.
+- Strain relief to prevent accidental disconnection.
+- Compact protective enclosures for electronic components.
+- Improved accessibility for maintenance and battery replacement.
+- Modular hardware design to simplify component replacement.
+
+### 8.3 System Performance and Reliability
+
+- Improve ground-drop detection range and reliability.
+- Verify the revised wheel-speed detection firmware on physical hardware.
+- Conduct further dynamic testing under realistic operating conditions.
+- Verify complete hazard detection and warning response times.
+- Conduct further electrical and mechanical reliability testing.
+
+These improvements aim to transition the existing
+functional prototype towards a more reliable,
+maintainable and manufacturable product design.
+
+Further safety validation would be required before
+practical deployment.
+
 
 ## 9. Technical Skills Demonstrated
 
