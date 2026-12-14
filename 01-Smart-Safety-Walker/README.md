@@ -56,7 +56,6 @@ hardware implementation, electrical wiring and system integration.
   <em>Overall system architecture illustrating power distribution, sensor inputs, central processing and warning outputs.</em>
 </p>
 
-
 The system uses an Arduino Nano ESP32 as its central controller, integrating three sensing subsystems with a common warning interface.
 
 | Subsystem | Component | Function |
@@ -69,6 +68,25 @@ The system uses an Arduino Nano ESP32 as its central controller, integrating thr
 | Battery monitoring | Resistive voltage divider | Battery-voltage measurement circuit |
 | Visual interface | 16x2 LCD | Hazard and system status messages |
 | Audible interface | Buzzer | Hazard-specific warning signals |
+
+### Electrical Schematic Documentation
+
+A complete electrical schematic was developed using
+KiCad to retrospectively document the seven electrical
+subsystems of the Smart Safety Walker prototype.
+
+The schematic includes power distribution, battery
+monitoring, microcontroller connections, sensor
+interfaces and visual and audible warning circuits.
+
+**Design Files:**
+
+- [Electrical Schematic (PDF)](Electrical/Smart-Safety-Walker-Electrical-Schematic.pdf)
+- [Editable KiCad Project Files](Electrical/KiCad/)
+
+Reconstructed circuits and unverified component values
+are identified within the schematic. Further hardware
+verification is required before practical deployment.
 
 ## 4. Electrical System Design
 
@@ -302,7 +320,6 @@ the university team's tested software version.
 
 ### 8.1 Electrical and Electronic System Development
 
-- Complete detailed electrical schematic documentation using KiCad.
 - Develop a custom PCB to replace breadboard circuitry.
 - Implement and verify battery-voltage monitoring and low-battery warnings.
 - Verify sensor interfaces and electrical signal integrity.
