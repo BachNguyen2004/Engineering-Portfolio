@@ -18,7 +18,7 @@ This portfolio showcases selected industrial experiences, university engineering
 
 | Project | Technical Focus |
 |---|---|
-| Smart Safety Walker | Embedded systems, power supply design and sensor integration |
+| [Smart Safety Walker](01-Smart-Safety-Walker/) | Embedded systems, power supply design and sensor integration |
 | Overhead Crane Control Cabinets | Industrial electrical wiring and motor control |
 | CNC Milling Machine Refurbishment | Electrical diagnostics, component replacement and troubleshooting |
 | Interactive Mechanical Tortoise | Mechatronic integration, electronics and fabrication |
