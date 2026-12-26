@@ -22,8 +22,8 @@ This portfolio showcases selected industrial experiences, university engineering
 | [Overhead Crane Control Cabinets](02-Overhead-Crane-Control-Cabinets/) | Industrial cabinet wiring and electrical schematic interpretation |
 | [CNC Milling Machine Refurbishment](03-CNC-Milling-Machine-Refurbishment/) | Electrical diagnostics, component replacement and troubleshooting |
 | [Interactive Mechanical Tortoise](04-Interactive-Mechanical-Tortoise/) | Mechatronic integration, electronics and fabrication |
-| SOLIDWORKS Design Exercises | 3D modelling and mechanical design |
-| FPGA Digital Watch | Digital logic design and Verilog HDL |
+| [SOLIDWORKS Design Exercises](05-SOLIDWORKS-Design-Exercises/) | Mechanical assemblies, curved geometry and technical drawings |
+| [FPGA Digital Watch](https://github.com/BachNguyen2004/fpga-digital-watch) | Digital logic design and Verilog HDL (university coursework; separate repository) |
 
 ## Industry Experience
 
