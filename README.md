@@ -21,7 +21,7 @@ This portfolio showcases selected industrial experiences, university engineering
 | [Smart Safety Walker](01-Smart-Safety-Walker/) | Embedded systems, power supply design and sensor integration |
 | [Overhead Crane Control Cabinets](02-Overhead-Crane-Control-Cabinets/) | Industrial cabinet wiring and electrical schematic interpretation |
 | [CNC Milling Machine Refurbishment](03-CNC-Milling-Machine-Refurbishment/) | Electrical diagnostics, component replacement and troubleshooting |
-| Interactive Mechanical Tortoise | Mechatronic integration, electronics and fabrication |
+| [Interactive Mechanical Tortoise](04-Interactive-Mechanical-Tortoise/) | Mechatronic integration, electronics and fabrication |
 | SOLIDWORKS Design Exercises | 3D modelling and mechanical design |
 | FPGA Digital Watch | Digital logic design and Verilog HDL |
 
