@@ -8,6 +8,12 @@ My technical interests include industrial automation, control systems, embedded 
 
 This portfolio showcases selected industrial experiences, university engineering projects and technical design exercises.
 
+## Selected Engineering Highlights
+
+- Personally wired **two of three industrial overhead crane control cabinets**, following supplied electrical drawings under workplace guidance.
+- Supported electrical diagnostics, component replacement and wiring during the refurbishment of **one industrial CNC milling machine**.
+- Designed and integrated power distribution, battery-voltage monitoring and warning electronics for a university assistive walker prototype, with responsibility for electrical wiring and hardware integration.
+
 ## Education
 
 **University of Melbourne**
@@ -23,7 +29,7 @@ This portfolio showcases selected industrial experiences, university engineering
 | [CNC Milling Machine Refurbishment](03-CNC-Milling-Machine-Refurbishment/) | Electrical diagnostics, component replacement and troubleshooting |
 | [Interactive Mechanical Tortoise](04-Interactive-Mechanical-Tortoise/) | Mechatronic integration, electronics and fabrication |
 | [SOLIDWORKS Design Exercises](05-SOLIDWORKS-Design-Exercises/) | Mechanical assemblies, curved geometry and technical drawings |
-| [FPGA Digital Watch](https://github.com/BachNguyen2004/fpga-digital-watch) | Digital logic design and Verilog HDL (university coursework; separate repository) |
+| [FPGA Digital Watch](https://github.com/BachNguyen2004/fpga-digital-watch) | Digital logic design and SystemVerilog HDL (university coursework; separate repository) |
 
 ## Industry Experience
 

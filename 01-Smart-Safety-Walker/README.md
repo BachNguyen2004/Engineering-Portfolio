@@ -372,13 +372,7 @@ practical deployment.
 
 This project was developed as part of ELEN30013 Electronic System Implementation at the University of Melbourne.
 
-Team members:
-
-- The Bach Nguyen
-- Yui Hei Luk
-- Jakab Nyeste
-
-The prototype and experimental results represent collaborative team achievements. Individual responsibilities are distinguished throughout this portfolio.
+This three-member team consisted of The Bach Nguyen and two teammates. The prototype, original firmware and experimental results represent collaborative team achievements. My individual responsibilities are distinguished throughout this portfolio. Teammate names and other identifying details are omitted from this README for privacy.
 
 ---
 
